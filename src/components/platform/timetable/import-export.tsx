@@ -334,8 +334,7 @@ X-WR-TIMEZONE:UTC
     } catch (error) {
       toast({
         title: 'Preview Failed',
-        description: 'Failed to preview import file',
-        variant: 'destructive'
+        description: 'Failed to preview import file'
       })
     } finally {
       setIsProcessing(false)
@@ -388,8 +387,7 @@ X-WR-TIMEZONE:UTC
     } catch (error) {
       toast({
         title: 'Import Failed',
-        description: error instanceof Error ? error.message : 'Failed to import timetable',
-        variant: 'destructive'
+        description: error instanceof Error ? error.message : 'Failed to import timetable'
       })
     } finally {
       setIsProcessing(false)
