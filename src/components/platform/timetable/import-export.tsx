@@ -126,8 +126,7 @@ export function ImportExportDialog({
     } catch (error) {
       toast({
         title: 'Export Failed',
-        description: error instanceof Error ? error.message : 'Failed to export timetable',
-        variant: 'destructive'
+        description: error instanceof Error ? error.message : 'Failed to export timetable'
       })
     } finally {
       setIsProcessing(false)
